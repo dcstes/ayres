@@ -300,4 +300,9 @@ Chapter 11 Desargues' Involution Theorem
 	   to construct a tangent line at a given point of the conic
 	   Consider inscribed triangle + tangent at a vertex
 	   as degenerate quadrangle inscribed in the conic
+	3a.Construction of one double point M of involution on a line
+	   Line meets conic in K,K" and meets the two tangents at R,S in X,X"
+	   intersection M of line with chord of contact of the two tangents
+	   Consider two tangents to a conic + join of point of contacts
+	   counted twice as a degenerate case of an inscribed quadrangle
 
