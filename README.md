@@ -50,12 +50,15 @@ Republished in 1922 : Les mâitres de la pensée scientifique, publiée par les 
 * Michel Chasles, Traité de géométrie supérieure, 1880, Gauthier-Villars, Paris
 * L.N.M. Carnot, Traité de la corrélation des figures, Paris, IX (1801)
 * L.N.M. Carnot, Géométrie de Position, XI (1803), Imprimerie de Crapelet, Paris
-* Karl Doehlemann, Projektive Geometrie in synthetischer Behandlung, 1905, Leipzig
+* Karl Doehlemann, Projektive Geometrie in synthetischer Behandlung, 1905, Leipzig (in German)
 * Luigi Cremona, Elementi di geometria projettiva, Torino, 1873 (Italian, later translated into German and French)
 * Luigi Cremona, Elements of projective geometry, Clarendon Press 1885 (English translation with foreword from Cremona)
 * Luigi Cremona, Elements of projective geometry, Oxford University Press, 1913
 * Luigi Cremona, Elements of projective geometry, 1960, Dover Pubs, New York
 * André Delachet, La Géometrie Projective, 1964, Presses Univ. de France
+* Ad Meskens, Joannes della Faille s.j.: mathematics, modesty and missed opportunities. Brussel : Belgisch Historisch Instituut te Rome, 2005 (in English)
+* Agostini, Amedeo,  Due letere inedite di Girolamo Saccheri, Roma, Bardi 1931 (in Italian)
+* Jacob Steiner, Allgemeine Theorie über das Beruhren und Schneiden der Kreise und der Kugeln worunter eine grosse Anzahl neuer Untersuchungen, Zürich : Orell Füssli , 1931  (in German)
 
 Chapter 1 Introduction
 
