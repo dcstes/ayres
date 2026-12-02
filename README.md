@@ -310,4 +310,6 @@ Chapter 11 Desargues' Involution Theorem
 	   intersection M of line with chord of contact of the two tangents
 	   Consider two tangents to a conic + join of point of contacts
 	   counted twice as a degenerate case of an inscribed quadrangle
+	4. Pencil of 3 point conics
+	   Quadrangle RS AC 4 points and variable point B
 
