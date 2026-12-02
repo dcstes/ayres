@@ -57,7 +57,7 @@ Republished in 1922 : Les mâitres de la pensée scientifique, publiée par les 
 * Luigi Cremona, Elements of projective geometry, 1960, Dover Pubs, New York
 * André Delachet, La Géometrie Projective, 1964, Presses Univ. de France
 * Ad Meskens, Joannes della Faille s.j.: mathematics, modesty and missed opportunities. Brussel : Belgisch Historisch Instituut te Rome, 2005 (in English)
-* Agostini, Amedeo,  Due letere inedite di Girolamo Saccheri, Roma, Bardi 1931 (in Italian)
+* Agostini, Amedeo,  Due lettere inedite di Girolamo Saccheri, in: Memorie Della Reale Accademia D'Italia, Roma, del Dott.G.Bardi 1931-IX (in Italian, comments on the mathematical and theoretical mechanics letters in Latin and Italian between Girolamo Saccheri (1667-1733) and Guido Grandi (1671-1742))
 * Jacob Steiner, Allgemeine Theorie über das Beruhren und Schneiden der Kreise und der Kugeln worunter eine grosse Anzahl neuer Untersuchungen, Zürich : Orell Füssli , 1931  (in German)
 
 Chapter 1 Introduction
