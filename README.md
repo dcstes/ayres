@@ -241,6 +241,8 @@ Chapter 8 Point Conics and Line Conics
 	   Five line conic abcrs where A,B,C and A1,B1,C1 are intersections
 	   Construction of Line Of Pappos p using Smalltalk Block
 	   Points of contact S1 and S2 in color green and blue
+	2c.Same as 2b but projective line conic in color black
+	   Five line conic
 	4. Tangent Line for projective point conic at a given point T
 	4b.Tangents for all points to point conic: projective line conic
 	   Self-duality of projective conic
