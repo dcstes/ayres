@@ -312,4 +312,9 @@ Chapter 11 Desargues' Involution Theorem
 	   counted twice as a degenerate case of an inscribed quadrangle
 	4. Pencil of 3 point conics
 	   Quadrangle RS AC 4 points and variable point B
+	5. Nine point projective conic with respect to a line "o" 
+	   Quadrangle ABCD : diagonal triangle EFG 3 points on a conic
+	   + 6 harmonic conjugates of the intersections of the sides of
+	   the quadrangle and line "o" (only two constructed, Y and Z)
+	   Relates to the Feuerbach nine point circle
 
