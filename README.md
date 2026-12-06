@@ -142,6 +142,7 @@ Chapter 4 Harmonic Sets
 	1c. harmonic conjugate point E for points A,B,D
 	1d. harmonic conjugate line e for lines a,b,d
 	1e. harmonic set of lines (complete quadrilateral)
+	1f. harmonic set (harmonic tetrad) of points A,B,D harmonicPointBlock
 	2.  harmonic set of points by section of harmonic set of lines
 	3.  harmonic points of a complete quadrangle (diagonal triangle)
 	3b. quadrilateral of harmonic points of a complete quadrangle 
