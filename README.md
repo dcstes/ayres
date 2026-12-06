@@ -318,4 +318,5 @@ Chapter 11 Desargues' Involution Theorem
 	   + 6 harmonic conjugates of the intersections of the sides of
 	   the quadrangle and line "o" (only two constructed, Y and Z)
 	   Relates to the Feuerbach nine point circle
+	5b.Same as 5 : nine point projective conic using harmonicPointBlock
 
