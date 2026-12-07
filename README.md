@@ -235,6 +235,8 @@ Chapter 8 Point Conics and Line Conics
 	   Five point conic ABCRS where a=AR,a1=AS,b=AR,b1=AS,c=AR,c1=AS
            Construction of Point Of Pappos P using Smalltalk Block
 	   Tangent Lines PR and PS in color green
+	1c.Same as 1b but with arbitrary point Q
+	   Computing intersection of line QR and conic (R + second point)
 	2. Projective Line Conic r(A,B,C,...) -^ s(A1,B1,C1,...)
 	   Construction of Line Of Pappos p
 	   Points of contact S1 and S2 in color green and blue
@@ -259,6 +261,8 @@ Chapter 9 Poles and Polar Lines
 	   Harmonic conjugate of pole Q wrt points of the point conic
 	   Complete quadrangle inscribed in point conic (green)
 	   Diagonal triangle of the complete quadrangle (blue)
+	1c.Polar Line for arbitrary point Q with respect to a point conic
+	   Same as 1 but construction for arbitrary point Q using chap8-1c
 
 Chapter 10 Theorems of Pascal and Brianchon
 
