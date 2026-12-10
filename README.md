@@ -261,8 +261,11 @@ Chapter 9 Poles and Polar Lines
 	   Harmonic conjugate of pole Q wrt points of the point conic
 	   Complete quadrangle inscribed in point conic (green)
 	   Diagonal triangle of the complete quadrangle (blue)
-	1c.Polar Line for arbitrary point Q with respect to a point conic
-	   Same as 1 but construction for arbitrary point Q using chap8-1c
+	1c.Polar line for arbitrary point Q with respect to a point conic
+	   same as 1 but construction for arbitrary point Q using chap8-1c
+	1d.Polar line for two arbitrary points with respect to a point conic
+	   Construction of pole Q3 of line Q1Q2 by intersection of polar lines
+	   Construction of the self-polar triangle Q1Q2Q3
 
 Chapter 10 Theorems of Pascal and Brianchon
 
