@@ -51,6 +51,10 @@ Republished in 1922 : Les mâitres de la pensée scientifique, publiée par les 
 * L.N.M. Carnot, Traité de la corrélation des figures, Paris, IX (1801)
 * L.N.M. Carnot, Géométrie de Position, XI (1803), Imprimerie de Crapelet, Paris
 * Karl Doehlemann, Projektive Geometrie in synthetischer Behandlung, 1905, Leipzig (in German)
+Theoretical book on Operation des Schneidens/Projizierens, Dualität, Perspektive Punktreihen, Perspektive Strahlenbüschel, Doppelverhältnis, Desargues Dreiecke in verschiedenen Ebenen, Ceva, Pascal, Brianchon, Involutions, Pol und Polare (Polarentheorie der Kegelschnitte), Polardreieck, Kegel und Regelflächen 2. Ordnung
+* Karl Doehlemann, Grundzüge der Perspektive nebst Anwendungen, 1916, Teubner, Leipzig, Berlin (in German)
+Book on geometry applications (Anwendungen) (photography, painting, arts, architecture) in the series of books "Aus Natur und Geisteswelt : Sammlung wissenschaftlich-gemeinverständlicher Darstellungen"
+Doehlemann also published " Die Perspektive der Brüder Van Eyck" and " Die Entwicklung der Perspektive in der altniederländischen Kunst"
 * Luigi Cremona, Elementi di geometria projettiva, Torino, 1873 (Italian, later translated into German and French)
 * Luigi Cremona, Elements of projective geometry, Clarendon Press 1885 (English translation with foreword from Cremona)
 * Luigi Cremona, Elements of projective geometry, Oxford University Press, 1913
