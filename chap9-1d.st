@@ -111,12 +111,14 @@ polarLines _ OrderedCollection new.
 Q1 _ sketch point:-3.5@1.5.
 Q1 cross.Q1 name:'Q1'.
 Q2 _ sketch point:-3.5@2.5.
-Q2 cross.Q1 name:'Q2'.
+Q2 cross.Q2 name:'Q2'.
 
 { Q1.Q2 } do: [ :X |
 		| K L Y Z x y xc1 yc p q |
 x _ sketch line:X to:R.
+x hide.
 y _ sketch line:X to:S.
+y hide.
 xc1 _ sketch intersectionOf:x and:c1.
 xc1 hide.
 yc _ sketch intersectionOf:y and:c.
@@ -126,12 +128,14 @@ p hide.
 Y _ sketch intersectionOf:p and:c.
 Y hide.
 p _ sketch line:S to:Y.
+p hide.
 Y _ sketch intersectionOf:x and:p.
 q _ sketch line:P to:yc.
 q hide.
 Z _ sketch intersectionOf:q and:c1.
 Z hide.
 q _ sketch line:R to:Z.
+q hide.
 Z _ sketch intersectionOf:y and:q.
 conic add:Y.
 conic add:Z.
