@@ -331,3 +331,10 @@ Chapter 11 Desargues' Involution Theorem
 	   Relates to the Feuerbach nine point circle
 	5b.Same as 5 : nine point projective conic using harmonicPointBlock
 
+Chapter 12 Pencils of Points and Lines on a Conic
+
+	1a. Elementary perspectivity on conic C(A,B,C,...) =^ O(a,b,c,...)
+	    with O any point on the conic C
+	    Elementary perspectivity on conic C(A,B,C,...) =^ x(A1,B1,C1,...)
+	    with x any line not on the point O
+
