@@ -333,8 +333,15 @@ Chapter 11 Desargues' Involution Theorem
 
 Chapter 12 Pencils of Points and Lines on a Conic
 
-	1a. Elementary perspectivity on conic C(A,B,C,...) =^ O(a,b,c,...)
+	1a. Elementary perspectivity on point conic C(A,B,C,...) =^ O(a,b,c,...)
+	    Pencil of points on a Conic
 	    with O any point on the conic C
 	    Elementary perspectivity on conic C(A,B,C,...) =^ x(A1,B1,C1,...)
 	    with x any line not on the point O
+	1b. Dual of 1a   using a 10point line conic as in chap8-2c
+	    Pencil of lines on a Conic
+	    Elementary perspectivity on line conic C(a,b,c,...)=^R(a2,b2,c2,...)
+	    with R any point not on the line conic, and not on r
+	    with r any line on the line conic, but not on the point R
+	    such that intersections aa2,bb2,cc2 are on the line r
 
