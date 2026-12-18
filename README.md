@@ -350,4 +350,7 @@ Chapter 12 Pencils of Points and Lines on a Conic
 	    with R any point not on the line conic, and not on r
 	    with r any line on the line conic, but not on the point R
 	    such that intersections aa2,bb2,cc2 are on the line r
+	1d. Dual of 1a similar to 1b
+	    pencil of lines (POL) on a conic using :to:by:do: message (degrees)
+
 
