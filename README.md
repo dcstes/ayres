@@ -182,6 +182,8 @@ Chapter 5 Projectivities
            where the line A A' is self-corresponding is a perspectivity
 	2. Projectivities and the Pappos configuration: general case
 	   Construction projectivity using axis of projectivity (Pappos)
+	2b.Projectivity of POP with lineOfPapposBlock like in chap8-2b
+	   General case r(A,B,C,...) -^ s(A1,B1,C1,...)
 	3. Projectivities and the Pappos configuration: superposed POP case
 	   Construction projectivity using axis different projectivity (Pappos)
 	4. Example of Hyperbolic Projectivity of superposed POP
