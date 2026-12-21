@@ -191,6 +191,9 @@ Chapter 5 Projectivities
 	   General case r(A,B,C,...) -^ s(A1,B1,C1,...)
 	3. Projectivities and the Pappos configuration: superposed POP case
 	   Construction projectivity using axis different projectivity (Pappos)
+	3b.Projectivity of superposed POP with lineOfPapposBlock 
+	   General case r(A,B,C,...) -^ r(A1,B1,C1,...)
+	   Red points mapped by the projectivity to green points
 	4. Example of Hyperbolic Projectivity of superposed POP
 	   Harmonic Conjugates wrt two points: the two points are double points
 	5a.Projectivity of superposed POP (Hyperbolic, two double points M,N)
