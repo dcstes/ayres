@@ -52,9 +52,12 @@ Republished in 1922 : Les mâitres de la pensée scientifique, publiée par les 
 * L.N.M. Carnot, Géométrie de Position, XI (1803), Imprimerie de Crapelet, Paris
 * Karl Doehlemann, Projektive Geometrie in synthetischer Behandlung, 1905, Leipzig (in German)
 Theoretical book on Operation des Schneidens/Projizierens, Dualität, Perspektive Punktreihen, Perspektive Strahlenbüschel, Doppelverhältnis, Desargues Dreiecke in verschiedenen Ebenen, Ceva, Pascal, Brianchon, Involutions, Pol und Polare (Polarentheorie der Kegelschnitte), Polardreieck, Kegel und Regelflächen 2. Ordnung
+* Karl Doehlemann, Projektive Geometrie in synthetischer Behandlung, 1912, Berlin und Leipzig (third and improved edition, in German).
+Published by G.J.Göschen'sche Verlagshandlung in the series "Sammlung Göschen"
 * Karl Doehlemann, Grundzüge der Perspektive nebst Anwendungen, 1916, Teubner, Leipzig, Berlin (in German)
 Book on geometry applications (Anwendungen) (photography, painting, arts, architecture) in the series of books "Aus Natur und Geisteswelt : Sammlung wissenschaftlich-gemeinverständlicher Darstellungen"
-Doehlemann also published " Die Perspektive der Brüder Van Eyck" and " Die Entwicklung der Perspektive in der altniederländischen Kunst"
+* Karl Doehlemann, "Die Perspektive der Brüder Van Eyck" and "Die Entwicklung der Perspektive in der altniederländischen Kunst"
+Short articles published in the journal "Mathematik und Physik"
 * Luigi Cremona, Elementi di geometria projettiva, Torino, 1873 (Italian, later translated into German and French)
 * Luigi Cremona, Elements of projective geometry, Clarendon Press 1885 (English translation with foreword from Cremona)
 * Luigi Cremona, Elements of projective geometry, Oxford University Press, 1913
@@ -63,6 +66,8 @@ Doehlemann also published " Die Perspektive der Brüder Van Eyck" and " Die Entw
 * Ad Meskens, Joannes della Faille s.j.: mathematics, modesty and missed opportunities. Brussel : Belgisch Historisch Instituut te Rome, 2005 (in English)
 * Agostini, Amedeo,  Due lettere inedite di Girolamo Saccheri, in: Memorie Della Reale Accademia D'Italia, Roma, del Dott.G.Bardi 1931-IX (in Italian, comments on the mathematical and theoretical mechanics letters in Latin and Italian between Girolamo Saccheri (1667-1733) and Guido Grandi (1671-1742))
 * Jacob Steiner, Allgemeine Theorie über das Beruhren und Schneiden der Kreise und der Kugeln worunter eine grosse Anzahl neuer Untersuchungen, Zürich : Orell Füssli , 1931  (in German)
+* Ludovic Balavoine, Gilles Simon, Les précurseurs flamands: Rogier van der Weyden et les frères Van Eyck au prisme de la perspective,  Turnhout, Brepols, 2025 (in French)
+* Ludovic Balavoine, Jan van Eyck: Als Ich Can. 2021, Presse Universitaire du Septentrion, Villeneuve d'Ascq (in French)
 
 Chapter 1 Introduction
 
