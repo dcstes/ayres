@@ -292,6 +292,10 @@ Chapter 10 Theorems of Pascal and Brianchon
 	1c.Simple hexagon A1A2A3A4A5A6 inscribed in a five point (point) conic
 	   Intersections A1A2.A4A5 , A2A3.A5A6 , A3A4.A6A1 are collinear
 	   Theorem (or line) of Pascal (in color blue)
+	1d.Simple hexagon A1A2A3A4A5A6 inscribed in a five point (point) conic
+	   Intersections A1A2.A4A5 , A2A3.A5A6 , A3A4.A6A1 are collinear
+	   Theorem (or line) of Pascal (in color blue)
+	   Pascal using points from chap8-1c and Smalltalk lineOfPascalBlock
 
 Chapter 11 Desargues' Involution Theorem
 
