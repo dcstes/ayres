@@ -1,4 +1,4 @@
-| sketch R S Q1 Q2 Q3 Q4 Q5 Q6 A a B b C c A1 a1 B1 b1 C1 c1 P lineOfPascalBlock pointOfPapposBlock pointOfPapposForPencilsBlock conic |
+| sketch R S Q1 Q2 Q3 Q4 Q5 Q6 A a B b C c A1 a1 B1 b1 C1 c1 P lineOfPascalBlock pointOfPapposBlock pointOfPapposForPencilsBlock hexagon |
 
 lineOfPascalBlock _ [ :points |
 	|
@@ -113,7 +113,7 @@ a1 _ sketch line:A to:S.
 b1 _ sketch line:B to:S.
 c1 _ sketch line:C to:S.
 
-conic _ OrderedCollection new.
+hexagon _ OrderedCollection new.
 
 P _ pointOfPapposForPencilsBlock value:{ a. b. c } value:{ a1. b1. c1. }.
 P name:'P'.
@@ -137,7 +137,7 @@ Q1 _ sketch point:-3.5@1.5.
 Q1 cross.Q1 name:'Q1'.
 Q2 _ sketch point:0@-3.5.
 Q2 cross.Q2 name:'Q2'.
-Q3 _ sketch point:2@3.5.
+Q3 _ sketch point:-3.5@-3.5.
 Q3 cross.Q3 name:'Q3'.
 Q4 _ sketch point:3.5@1.5.
 Q4 cross.Q4 name:'Q4'.
@@ -166,7 +166,7 @@ Z _ sketch intersectionOf:q and:c1.
 Z hide.
 q _ sketch line:R to:Z.
 Z _ sketch intersectionOf:y and:q.
-conic add:Z.
+hexagon add:Z.
 ].
 
-lineOfPascalBlock value:conic.
+lineOfPascalBlock value:hexagon.
